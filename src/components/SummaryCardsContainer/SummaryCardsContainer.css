@@ -1,0 +1,8 @@
+.summary-cards-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0 0 0;
+  flex-wrap: wrap;
+}

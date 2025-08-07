@@ -1,0 +1,25 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: #fcfcfc;
+}
+
+.grid-container {
+  height: 60vh;
+  width: 80vw;
+  margin-block: 2rem;
+}
+
+.loading-container {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.error-container {
+  color: red;
+  text-align: center;
+  margin-top: 2rem;
+}
